@@ -3,3 +3,12 @@ flowers
 *.o
 *.dSYM/
 .DS_Store
+
+# Файлы сборки практических работ
+/pr1/program[123]
+/pr2/program[123]
+/pr3/pr3
+/pr1/libarraywork.a
+/pr2/libtextio.a
+/pr3/libarray.so
+/pr3/libmatrix.so
